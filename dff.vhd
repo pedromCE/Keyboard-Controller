@@ -9,7 +9,7 @@ entity dff is
     );
 end dff;
 
-architecture structural of dff is
+architecture behavioral of dff is
 begin
 
     process(GClock, GReset)
@@ -21,4 +21,4 @@ begin
         end if;
     end process;
 
-end structural;
+end behavioral;
